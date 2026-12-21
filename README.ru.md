@@ -800,4 +800,5 @@ docs/               command guides and CI notes
 
 ## Лицензия
 
-MIT. См. [LICENSE](LICENSE).
+MITNC-1.0 (MIT + No Claude) — полный текст в [`LICENSE`](./LICENSE). Сторонние данные и источники сохраняют свои условия.
+
